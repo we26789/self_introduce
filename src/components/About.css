@@ -1,0 +1,56 @@
+.about {
+  padding: var(--section-padding);
+}
+
+.about-card {
+  background: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  box-shadow: 0 1px 3px var(--color-card-shadow);
+  border: 1px solid var(--color-border);
+}
+
+.about-content p {
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.about-content p:last-of-type {
+  margin-bottom: 32px;
+}
+
+.about-stats {
+  display: flex;
+  gap: 40px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-number {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-card {
+    padding: 32px 24px;
+  }
+
+  .about-stats {
+    justify-content: center;
+  }
+}
