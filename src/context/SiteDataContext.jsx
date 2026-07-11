@@ -4,7 +4,7 @@ import defaultData from '../data/defaultData'
 const SiteDataContext = createContext(null)
 
 const STORAGE_KEY = 'portfolio-site-data'
-const DATA_VERSION = '11.0'
+const DATA_VERSION = '12.0'
 
 // API 地址（Vercel 部署后自动生效，本地开发用 /api/portfolio）
 const API_URL = '/api/portfolio'
